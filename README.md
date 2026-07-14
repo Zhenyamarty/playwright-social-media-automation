@@ -63,7 +63,7 @@ This separation makes projects easier to maintain and allows scripts to run loca
 
 Some workflows require Android devices instead of desktop browsers.
 
-For example, **[Multilogin Cloud Phones](https://multilogin.com/mobile/cloud-phone/)** provide:
+For example, **[Multilogin Cloud Phones](https://multilogin.com/mobile/cloud-phone/?utm_source=github&utm_medium=media&utm_campaign=link1Z)** provide:
 
 - Android 10–16 support
 - ADB access
@@ -75,7 +75,7 @@ Because Playwright remains independent from the execution environment, the same 
 
 ## Related resources
 
-- [Multilogin Cloud Phones](https://multilogin.com/mobile/cloud-phone/)
+- [Multilogin Cloud Phones](https://multilogin.com/mobile/cloud-phone/?utm_source=github&utm_medium=media&utm_campaign=link1Z)
 - Multilogin API Documentation
 - Playwright Documentation
 
