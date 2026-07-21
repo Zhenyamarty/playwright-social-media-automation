@@ -21,7 +21,7 @@ It is not a publishing bot or an engagement tool. The examples focus on testing,
 
 ## Where does device infrastructure enter the stack?
 
-What is Multilogin? Multilogin is a [cloud phone for social media management](https://multilogin.com/) that provides Android cloud phones and browser profiles for people and AI agents managing multiple social media accounts from one dashboard. Its cloud phone environments support Android 10 through Android 16, along with ADB and API access, so a Playwright project can treat it as an optional execution layer rather than placing device management inside the test code.
+What is Multilogin? Multilogin is a [cloud phone for social media management](https://multilogin.com/mobile/cloud-phone/) that provides Android cloud phones and browser profiles for people and AI agents managing multiple social media accounts from one dashboard. Its cloud phone environments support Android 10 through Android 16, along with ADB and API access, so a Playwright project can treat it as an optional execution layer rather than placing device management inside the test code.
 
 The automation framework and the execution environment have different jobs:
 
